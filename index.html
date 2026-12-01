@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>题匠 · 中文试题生成器</title><script src="fallback.js"></script><script src="whiteboard.js"></script><script src="ai-settings.js"></script><script src="demo-data.js"></script><script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <title>题匠 · 中文试题生成器</title><script src="fallback.js"></script><script src="whiteboard.js"></script><script src="ai-settings.js"></script><script src="demo-data.js"></script><script src="ai-generate.js"></script><script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
   <style>
     :root{--ink:#243238;--muted:#708087;--line:#e6eceb;--paper:#fff;--bg:#f5f8f7;--mint:#bde6d6;--mint-deep:#287b67;--coral:#ef8e72;--yellow:#f4cf75;--shadow:0 18px 48px rgba(55,78,76,.10)}
     *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif} button,select,input{font:inherit}
@@ -20,7 +20,7 @@ window.addEventListener('DOMContentLoaded',()=>{const source=document.getElement
 <div class="app">
   <aside class="side">
     <div class="brand"><div class="mark">题</div><div><b>题匠</b><small>中文试题生成器</small></div></div>
-    <div class="step"><div class="eyebrow">01 · 学习对象</div><h3>学生级别</h3><select class="select" id="level"><option>中文三 · 初中级</option><option>中文二 · 初级</option><option>中文四 · 中高级</option></select></div>
+    <div class="step"><div class="eyebrow">01 · 学习对象</div><h3>学生级别</h3><select class="select" id="level"><option>初级</option><option>初中级</option><option>中级</option><option>中高级</option><option>高级</option></select></div>
     <div class="step"><div class="eyebrow">02 · 教材范围</div><h3>选择教材</h3><select class="select" id="book"><optgroup label="HSK"><option>HSK 1</option><option>HSK 2</option><option>HSK 3</option><option>HSK 4</option><option>HSK 5</option><option>HSK 6</option></optgroup><optgroup label="YCT"><option>YCT 1</option><option>YCT 2</option><option>YCT 3</option><option>YCT 4</option><option>YCT 5</option><option>YCT 6</option></optgroup><optgroup label="Chinese Made Easy"><option>Chinese Made Easy 1</option><option>Chinese Made Easy 2</option><option>Chinese Made Easy 3</option><option>Chinese Made Easy 4</option><option>Chinese Made Easy 5</option></optgroup><optgroup label="IB 中文"><option>美国学生 IB 中文</option></optgroup><optgroup label="美洲华语"><option>美洲华语 1</option><option>美洲华语 2</option><option>美洲华语 3</option><option>美洲华语 4</option><option>美洲华语 5</option><option>美洲华语 6</option><option>美洲华语 7</option><option>美洲华语 8</option><option>美洲华语 9</option><option>美洲华语 10</option></optgroup></select></div>
     <div class="step"><div class="eyebrow">03 · 上传内容</div><div class="upload"><label for="sourceFile">＋ 上传教材或课堂笔记<input id="sourceFile" type="file" accept=".pdf,.doc,.docx,.txt,.md" /></label><small>教材、课堂笔记、词表或练习册都可以作为出题来源。</small><div class="file-state" id="fileState"></div></div></div>
     <div class="step"><div class="eyebrow">04 · 选择课次</div><h3>本次练习范围</h3><input class="select" id="lessonName" value="" placeholder="请输入课次或课文名称，例如：第 3 课 / 我的家" /><small style="display:block;color:var(--muted);margin-top:7px;line-height:1.5">课次来自你上传的教材；系统不会预先内置固定课次。</small></div>
