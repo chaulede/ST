@@ -24,3 +24,4 @@ window.addEventListener('DOMContentLoaded',()=>{
     }catch(err){document.getElementById('fileState').innerHTML='<b>识别提示：</b> '+err.message+'<br/><span>如果是扫描版课本，请先进行 OCR。</span>'}
   });
 });
+
